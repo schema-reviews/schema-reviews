@@ -39,7 +39,7 @@ Official Website: [https://schema.reviews/](https://schema.reviews/)
 
 Get a permanent SEO review page with enhanced schema markup and dofollow backlink support.
 
-👉 [https://schema.reviews/submit](https://schema.reviews/submit)
+👉 [https://schema.reviews/submit/](https://schema.reviews/submit/)
 
 ### 🎁 Free Backlink Submission
 
